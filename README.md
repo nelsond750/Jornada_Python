@@ -1,0 +1,3 @@
+# Jornada_Python
+Este repositório contém todo percurso da Jornada Pyhton 2026, com o canal  Hashtag Programação
+Automação de processos em Python, Inteligência Artificial...
